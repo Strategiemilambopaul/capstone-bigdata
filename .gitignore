@@ -1,0 +1,21 @@
+# Secrets
+.env
+keys/
+*service-account*.json
+*credentials*.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
